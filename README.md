@@ -23,18 +23,18 @@ forge test --seed=42
 ```
 
 GitHub Actions runs on pushes, pull requests and manual dispatches. It installs
-the pinned March 0.5.0 release, checks/builds this package, and runs debug/release
+the pinned March 0.9.0 release, checks/builds this package, and runs debug/release
 tests and properties. Dependencies use published version 0.1.0 with a committed lockfile.
 Compile-time contract checks run with Z3.
 
 Exact, chain-neutral accounting for normalized wallet and exchange events in
 March. Produces immutable, balanced **drafts**, not blockchain transactions.
-Version 0.1.0; March 0.5.0 is pinned in `.march-version`.
+Version 0.1.0; March 0.9.0 is pinned in `.march-version`.
 
 ## Setup
 
 Run `forge deps` to install `finance-core` and `finance-ledger` 0.1.0 from ForgePM.
-Run `forge toolchain install v0.5.0` if needed;
+Run `forge toolchain install v0.9.0` if needed;
 `forge toolchain which` confirms the resolved compiler. No RPC, network account,
 API key, wallet secret, or clock capability is needed at runtime.
 
@@ -195,7 +195,7 @@ trade clearing, failed-transaction fee-only events, replay and reversals, plus
 generated conservation properties. Compile-time fixtures reject forged opaque
 values and invalid inherited precision refinements, after a positive control.
 
-March 0.5.0 accepts the positive accessor-to-`power10` fixture but reports
+March 0.9.0 accepts the positive accessor-to-`power10` fixture but reports
 `refinement_unverified`: its solver does not propagate the opaque accessor call
 into that proof. The accessor declares the 0..255 refinement and constructors
 enforce it at runtime; rejection of negative precision literals is verified.

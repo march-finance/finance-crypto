@@ -8,7 +8,7 @@ version = 2
 value = "sha256:59411f67a926325eb870e0bc2e5ea086304420fe79479b0b4aac9ff6e1453e4f"
 
 [toolchain]
-version = "v0.5.0"
+version = "v0.9.0"
 
 [[package]]
 name   = "finance-ledger"

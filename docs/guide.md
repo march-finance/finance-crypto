@@ -1,7 +1,7 @@
 # finance-crypto guide
 
 Normalize chain and exchange activity into exact accounting drafts.
-March 0.5.0; finance-crypto 0.1.0. This is not a blockchain client or signing SDK.
+March 0.9.0; finance-crypto 0.1.0. This is not a blockchain client or signing SDK.
 
 ## Install
 
@@ -16,7 +16,7 @@ finance-crypto = "0.1.0"
 
 Run `forge deps` and commit the application's lockfile. Core and ledger are
 explicit here because the example uses their APIs. Pin `.march-version` to
-`v0.5.0`; install with `forge toolchain install v0.5.0`.
+`v0.9.0`; install with `forge toolchain install v0.9.0`.
 No wallet, RPC credentials or private key is needed.
 
 ## Quickstart: construct a native transfer
@@ -152,7 +152,7 @@ NFT ownership, bridge assets, select UTXOs, establish finality or coordinate wri
 An exact draft is not proof of an external transaction or permission to move funds.
 
 Precision refinements are declared and constructors validate at runtime.
-March 0.5.0 reports refinement_unverified for the accessor-to-power10 fixture:
+March 0.9.0 reports refinement_unverified for the accessor-to-power10 fixture:
 do not claim the solver proves propagation through opaque accessors.
 See [verification and detailed semantics](../README.md) and the
 [tested quickstart](../test/docs_quickstart_test.march).
